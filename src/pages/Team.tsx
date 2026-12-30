@@ -104,14 +104,14 @@ return ( <div className="min-h-screen">
     </div>
   </section>
 
-  {/* Leadership */}
+  {/* Leadership  / People */}
   <section className="section-maritime">
     <div className="container mx-auto">
       <div className="text-center mb-12">
         <h2 className="text-3xl font-bold text-primary mb-4">{t("team.leadership.title")}</h2>
         <p className="text-lg text-muted-foreground">{t("team.leadership.subtitle")}</p>
       </div>
-      <div className="grid md:grid-cols-3 gap-8">
+      <div className="grid md:grid-cols-2 gap-8">
     {leadership.map((leader, index) => (
       <Card key={index} className="card-maritime group">
         <CardContent className="p-8 text-center">
@@ -144,7 +144,7 @@ return ( <div className="min-h-screen">
                 {t("team.leadership.experience")}
               </p>
               <p className="text-muted-foreground">{leader.experience}</p>
-            </div>
+            </div> 
             <div className="text-center">
               <p className="font-semibold text-primary">
                 {t("team.leadership.specialization")}
@@ -301,7 +301,7 @@ return ( <div className="min-h-screen">
   </section>
 </div>
 
-);
+ );
 };
 
 export default Team;
